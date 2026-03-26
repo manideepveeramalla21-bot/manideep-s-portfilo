@@ -1,0 +1,205 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  color: white;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: transparent;
+  position: fixed;
+  width: 100%;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: linear-gradient(to right, #0f2027, #2c5364);
+  padding: 0 50px;
+}
+
+.content h1 {
+  font-size: 50px;
+}
+
+.content h2 span {
+  color: #00c6ff;
+}
+
+.content p {
+  margin: 15px 0;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background: #00c6ff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ICONS */
+.icons i {
+  margin-right: 15px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* IMAGE */
+.image img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+/* ABOUT */
+.about {
+  padding: 60px;
+  background: #ffffff;
+  color: black;
+}
+
+.about h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.about-text {
+  width: 50%;
+}
+
+.about-image img {
+  width: 250px;
+  border-radius: 10px;
+}
+
+/* SKILLS */
+.skills {
+  padding: 60px;
+  text-align: center;
+  background: #f0f0f0;
+  color: black;
+}
+
+.skill {
+  margin: 10px;
+  padding: 10px;
+  background: #ddd;
+  border-radius: 5px;
+}
+
+/* PROJECTS */
+.projects {
+  padding: 60px;
+  text-align: center;
+  background: #ffffff;
+  color: black;
+}
+
+.project-card {
+  background: #eee;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  margin: auto;
+}
+
+.project-buttons a {
+  margin: 5px;
+  display: inline-block;
+  padding: 8px 12px;
+  background: #00c6ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* CERTIFICATIONS */
+.certifications {
+  padding: 60px;
+  text-align: center;
+  background: #f0f0f0;
+  color: black;
+}
+
+.certificate-card img {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* CONTACT */
+.contact {
+  padding: 60px;
+  text-align: center;
+  background: #2c5364;
+}
+
+input, textarea {
+  width: 60%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+/* SCROLL */
+html {
+  scroll-behavior: smooth;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .image img {
+    width: 200px;
+    margin-top: 20px;
+  }
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .about-text {
+    width: 100%;
+  }
+} 
